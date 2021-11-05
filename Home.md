@@ -16,3 +16,4 @@ Welcome to the daily_fudan wiki!
 3. determine your SCHEDULE for update SCHEDULE, such as "4 20" which means SCHEDULE will be updated when actions run at a time in 4-20 (UTC)
 4. create secrets "SCHEDULE" with "am_inf am_sup pm_inf pm_sup t_inf t_sup" such as "20 23 5 9 4 20"
 ![q2result4](https://i.loli.net/2021/11/06/EvDWZHxeRQiofS8.png)
+5. create secrets "GH_PAT" with the created token in Q1
