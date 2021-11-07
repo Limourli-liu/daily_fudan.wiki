@@ -17,3 +17,11 @@ Welcome to the daily_fudan wiki!
 4. create secrets "SCHEDULE" with "am_inf am_sup pm_inf pm_sup t_inf t_sup" such as "20 23 5 9 4 20"
 ![q2result4](https://i.loli.net/2021/11/06/EvDWZHxeRQiofS8.png)
 5. create secrets "GH_PAT" with the created token in Q1
+
+# Q3: How to delete the old fork
+1. click Settings   
+![ba4d84ed855e0ba5822116f6485c37a.png](https://i.loli.net/2021/11/07/bXsao1k2EchI6NZ.png)
+2. Scroll down   
+![a8ecfc5cbd67907022e1d9afb8ab16c.png](https://i.loli.net/2021/11/07/LbFz8jNPJ29M3eQ.png)
+3. confirm deletion   
+![4a7090747f59bfe35d7b04fc47b2774.png](https://i.loli.net/2021/11/07/d5YOljG8MTBXebr.png)
